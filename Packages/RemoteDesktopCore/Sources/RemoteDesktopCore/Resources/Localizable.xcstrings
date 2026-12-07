@@ -1,10 +1,46 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "Local network access is off." : {},
-    "Port %u is in use on this device." : {},
-    "The connection timed out." : {},
-    "The connection was closed." : {}
+    "Local network access is off." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本地网络访问已禁用。"
+          }
+        }
+      }
+    },
+    "Port %u is in use on this device." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设备上的 %u 端口已被占用。"
+          }
+        }
+      }
+    },
+    "The connection timed out." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "连接超时"
+          }
+        }
+      }
+    },
+    "The connection was closed." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "连接已关闭。"
+          }
+        }
+      }
+    }
   },
   "version" : "1.0"
 }
