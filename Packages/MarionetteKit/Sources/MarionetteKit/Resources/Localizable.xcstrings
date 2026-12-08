@@ -16,7 +16,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "“%@” 在 SSH 上没有回复。请确保它启用了远程登录。"
+            "value" : "“%@” 在 SSH 上没有回复。请确保启用了远程登录。"
           }
         }
       }
@@ -678,7 +678,14 @@
       }
     },
     "Marionette needs local network access. You can turn it on in Settings." : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marionette 需要本地网络访问权限才能正常工作，请在设置 App 中启用。"
+          }
+        }
+      }
     },
     "Mirror This Device" : {
       "localizations" : {
@@ -691,7 +698,14 @@
       }
     },
     "Mission Control" : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "调度中心"
+          }
+        }
+      }
     },
     "Negotiating…" : {
       "localizations" : {
@@ -1034,7 +1048,14 @@
       }
     },
     "Select the info button next to it to choose who may connect." : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "点击旁边的信息按钮，以选择允许连接的用户。"
+          }
+        }
+      }
     },
     "Show Desktop" : {
       "localizations" : {
@@ -1187,7 +1208,14 @@
       }
     },
     "The computer didn’t respond. Check that it’s awake, on the network, and has Screen Sharing turned on.%@" : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "计算机没有回复。请确保它已经唤醒，连接到网络，并启用了屏幕共享。%@"
+          }
+        }
+      }
     },
     "The computer sent something Marionette didn’t expect." : {
       "localizations" : {
@@ -1320,7 +1348,14 @@
       }
     },
     "The item no longer exists on the remote computer." : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "远程计算机上找不到该文件。"
+          }
+        }
+      }
     },
     "The key couldn’t be saved in the Keychain (error %d)." : {
       "localizations" : {
@@ -1357,13 +1392,20 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "网络丢包过高，不支持该功能。"
+            "value" : "网络丢包过多，不支持该功能。"
           }
         }
       }
     },
     "The network was losing too much data for High Performance." : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "由于网络丢包过多，无法使用高性能模式。"
+          }
+        }
+      }
     },
     "The password is incorrect." : {
       "localizations" : {
@@ -1586,7 +1628,14 @@
       }
     },
     "This folder no longer exists." : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "该文件夹不存在。"
+          }
+        }
+      }
     },
     "This isn’t an SSH private key. Paste the whole private key file, from “-----BEGIN” to the “-----END” line." : {
       "localizations" : {
@@ -1609,10 +1658,24 @@
       }
     },
     "To receive files, start dragging them on the Mac and drop them onto the box that appears on the top of the screen." : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "若要接收文件，只需在 Mac 端拖拽它们。屏幕顶端会出现接收框。"
+          }
+        }
+      }
     },
     "To send files, drag them from another app and drop them into a folder, a Finder window or the desktop in the remote session." : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "若要发送文件，只需从其他 App 拖拽到远程会话中的文件夹、访达窗口或桌面。"
+          }
+        }
+      }
     },
     "Touch ID" : {
       "localizations" : {
@@ -1775,10 +1838,24 @@
       }
     },
     "You don’t have permission to do this on the remote computer." : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "您没有在远程计算机上这么做的权限。"
+          }
+        }
+      }
     },
     "Your account on the remote computer isn’t allowed to do this." : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "您在远程计算机上使用的用户不允许进行该操作。"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"
