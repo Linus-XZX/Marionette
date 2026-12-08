@@ -38,7 +38,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Marionette 使用 Face ID 解锁并保护您的密码和 SSH 密钥。"
+            "value" : "Marionette 使用面容 ID 解锁并保护您的密码和 SSH 密钥。"
           }
         }
       }

@@ -3,7 +3,7 @@
   "strings" : {
     "Built-in Display" : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "内置显示器"
@@ -13,7 +13,7 @@
     },
     "Clipboard sharing is switched off for this computer." : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "剪贴板共享在该计算机上禁用。"
@@ -26,7 +26,7 @@
     },
     "External Display" : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "外接显示器"
@@ -36,7 +36,7 @@
     },
     "Screen 0" : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "屏幕 0"
@@ -46,7 +46,7 @@
     },
     "Simulated" : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "模拟"
@@ -56,7 +56,7 @@
     },
     "simulated transport carries no data" : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "模拟传输不携带任何数据"
@@ -66,7 +66,7 @@
     },
     "The server offers no login that proves its identity." : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "服务器没有提供可以验证身份的登录方式。"
@@ -76,7 +76,7 @@
     },
     "The server offers no mode usable on this connection." : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "服务器没有提供任何可用的模式。"
@@ -86,7 +86,7 @@
     },
     "The server would not encrypt the session." : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "该会话不会被加密。"
@@ -96,7 +96,7 @@
     },
     "The user name or password is incorrect." : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "用户名或密码错误。"
@@ -106,7 +106,7 @@
     },
     "Virtual Display" : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "虚拟显示器"
@@ -116,7 +116,7 @@
     },
     "Virtual Display #%lld" : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "虚拟显示器 %lld"

@@ -3,7 +3,7 @@
   "strings" : {
     "Local network access is off." : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "本地网络访问已禁用。"
@@ -13,7 +13,7 @@
     },
     "Port %u is in use on this device." : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "设备上的 %u 端口已被占用。"
@@ -23,20 +23,20 @@
     },
     "The connection timed out." : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "连接超时"
+            "value" : "连接超时。"
           }
         }
       }
     },
     "The connection was closed." : {
       "localizations" : {
-        "en" : {
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "连接已关闭。"
+            "value" : "连接被关闭。"
           }
         }
       }

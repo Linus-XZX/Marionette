@@ -438,7 +438,14 @@
       }
     },
     "Drop files on a folder or the desktop." : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将文件拖动到文件夹中或桌面上。"
+          }
+        }
+      }
     },
     "Edit Computer" : {
       "localizations" : {
@@ -1273,7 +1280,14 @@
       }
     },
     "The connection is metered or too slow for it." : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "网络连接设置为按量计费或速度过慢。"
+          }
+        }
+      }
     },
     "The connection to the remote computer closed." : {
       "localizations" : {
@@ -1701,10 +1715,24 @@
       }
     },
     "Use the computer in your own session." : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "直接作为该用户登录进新的会话。"
+          }
+        }
+      }
     },
     "Use the Mac’s name or address shown there when you add it in Marionette." : {
-
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 Marionette 中添加 Mac 的时候，可以参考此处显示的主机名或地址。"
+          }
+        }
+      }
     },
     "Video from the computer stopped arriving and couldn’t be restarted." : {
       "localizations" : {
